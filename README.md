@@ -39,6 +39,17 @@ Git仓库不支持一键导入, 请前往 [legado.aoaostar.com](https://legado.a
 
 ****
 
+* 精选可用书源 
+
+    + [访问直链](https://raw.githubusercontent.com/Lightconer/legado/release/sources/4420963a.json)
+    + [一键导入](legado://import/bookSource?src=https://raw.githubusercontent.com/Lightconer/legado/release/sources/4420963a.json)
+    + [访问网站]暂无
+    + 上一次同步状态: 同步成功, 共 382 条
+    + 更新时间: 2026-11-28 13:35:20
+    + 同步时间: 2026-11-28 13:35:20
+
+****
+
 * XIU2精品书源 🔥
 
     + [访问直链](https://legado.aoaostar.com/sources/71e56d4f.json)
